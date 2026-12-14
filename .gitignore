@@ -1,0 +1,9 @@
+results/
+output/
+.cache/
+__pycache__/
+sbi-logs/
+*.npz
+*.pt
+*.log
+etasi/external/

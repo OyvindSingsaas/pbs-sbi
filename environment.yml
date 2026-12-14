@@ -1,0 +1,20 @@
+# Versions used for the paper (Python 3.11, macOS arm64 and Linux).
+name: pbs
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - r-base=4.6
+  - r-spatstat.random=3.5.1
+  - r-spatstat.geom=3.8.2
+  - pip:
+      - numpy==2.4.6
+      - scipy==1.17.1
+      - numba==0.65.1
+      - torch==2.12.0
+      - sbi==0.24.0
+      - scikit-learn==1.8.0
+      - emcee==3.1.6
+      - pandas==3.0.3
+      - matplotlib==3.10.9
+      - pytest
