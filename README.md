@@ -4,7 +4,7 @@ Code for the paper *Pair-basis summaries for neural simulation-based inference i
 processes* (Singsaas, Eidsvik and Paige). It contains the point process representations, simulators,
 and scripts for  producing figures and tables in the paper.
 
-## The method in brief
+## The Pair-basis summaries method
 
 ![Construction of pbs](figures/pbs_overview.png)
 
