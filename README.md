@@ -6,7 +6,7 @@ and scripts for  producing figures and tables in the paper.
 
 ## The method in brief
 
-![Construction of pbs](figures/pbs_overview.png)
+![Construction of pbs](pbs_overview.png)
 
 Neural simulation-based inference (SBI) trains a conditional density estimator for
 p(θ | X) on simulated pairs (θ, X). For a point pattern, such an 
