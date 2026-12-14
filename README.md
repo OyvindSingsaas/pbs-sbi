@@ -77,12 +77,12 @@ git -C etasi/external/sbi_etas checkout 37f65db3b14405a1c03a386291257cbc6616bb01
 Training sizes, seeds and settings are fixed in the scripts to the values used in the paper.
 
 ```bash
-bash geyer/run.sh                 # about 15 minutes on 4 cores
-bash baddeley_silverman/run.sh    # a few minutes
-bash temporal/run.sh              # a day or more; see below
-bash etasi/run.sh                 # about a day; see below
-bash strauss/run.sh               # a few minutes
-python paper_skill_vs_theta.py    # after temporal/ and etasi/
+bash geyer/run.sh                
+bash baddeley_silverman/run.sh    
+bash temporal/run.sh               
+bash etasi/run.sh                
+bash strauss/run.sh              
+python paper_skill_vs_theta.py    
 ```
 
 ## Figures and tables
